@@ -8,7 +8,7 @@ A virtual group study platform where students study together live, solve doubts 
 - 🤖 **AI Doubt Solver** — Coding, Math, and Theory questions with multi-provider fallback (Groq → OpenRouter → Gemini) for high accuracy and uptime.
 - 🚪 **Task Gate** — Students must declare their study goal before entering a room, filtering out time-passers.
 - 📚 **Subject-Based Rooms** — Create or join rooms for DSA, UPSC, NEET, Maths, English, etc.
-- 🧮 **Math Verification** — In-browser symbolic verification using Pyodide + SymPy.
+- 🧮 **Math Verification** — In-browser symbolic verification using Pyodide + SymPy
 - 🛡️ **Moderation & Accountability** — Focus score, peer rating, inactivity nudge, and automated strike/timeout system.
 - 🔐 **Authentication & Database** — Supabase Auth + PostgreSQL with Row Level Security (RLS).
 
