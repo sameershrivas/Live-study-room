@@ -156,7 +156,7 @@ Open [http://localhost:3000](http://localhost:3000).
 
 1. Push code to GitHub.
 2. Import the repo on [Vercel](https://vercel.com).
-3. Add all environment variables under **Project Settings → Environment Variables**.
+3. Add all environment variables under **Project Settings → Environment Variables**
 4. Deploy.
 
 ## 📄 License
